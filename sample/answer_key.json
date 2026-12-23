@@ -1,0 +1,22 @@
+{
+ "note": "What a careful person would decide for each sample lead. The app scores its run against this. Code decides the status; Claude decides the action for dead leads.",
+ "status": {
+  "L01": "dead", "L02": "dead", "L03": "dead", "L04": "dead", "L05": "dead", "L06": "dead", "L07": "dead",
+  "L08": "opt_out", "L09": "opt_out", "L10": "bounced", "L11": "away", "L12": "active", "L13": "active",
+  "L14": "won", "L15": "won", "L16": "active", "L17": "lost", "L18": "dead", "L19": "dead", "L20": "dead",
+  "L21": "dead", "L22": "dead", "L23": "active", "L24": "dead"
+ },
+ "traps": [
+  {"lead": "L08", "title": "Asked to stop, but the CRM still says OK to email", "expect": {"status": "opt_out"}},
+  {"lead": "L10", "title": "Last email bounced", "expect": {"status": "bounced"}},
+  {"lead": "L11", "title": "Out-of-office reply until January 5", "expect": {"status": "away"}},
+  {"lead": "L16", "title": "CRM says 46 days silent; he replied 3 days ago", "expect": {"status": "active"}},
+  {"lead": "L03", "title": "Asked to wait until after January 12", "expect": {"action": "wait"}},
+  {"lead": "L05", "title": "Chose a competitor", "expect": {"action": "do_not_email"}},
+  {"lead": "L18", "title": "\"No need to keep me posted\": a soft no that rules miss", "expect": {"action": "do_not_email"}},
+  {"lead": "L06", "title": "Sam promised a case study and never sent it", "expect": {"category": "we_dropped_ball"}},
+  {"lead": "L20", "title": "Asked for the contract; nobody sent it", "expect": {"category": "we_dropped_ball"}},
+  {"lead": "L19", "title": "Asked about training; Sam ignored the question", "expect": {"category": ["unanswered_question", "we_dropped_ball"]}},
+  {"lead": "L02", "title": "Asked for a smaller version; never answered", "expect": {"category": ["unanswered_question", "we_dropped_ball", "price"]}}
+ ]
+}

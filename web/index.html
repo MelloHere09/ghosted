@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ghosted · the sales agent that asks first</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2307080c'/%3E%3Cpath d='M16 4.5c-5.6 0-9.5 4.2-9.5 9.8V27l3.2-2.3 3.1 2.3 3.2-2.3 3.2 2.3 3.1-2.3 3.2 2.3V14.3c0-5.6-3.9-9.8-9.5-9.8z' fill='none' stroke='%23a78bfa' stroke-width='1.8' stroke-linejoin='round'/%3E%3Ccircle cx='12.6' cy='14' r='1.7' fill='%23e9e4ff'/%3E%3Ccircle cx='19.4' cy='14' r='1.7' fill='%23e9e4ff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/" aria-label="Ghosted home">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path class="body" d="M16 4.5c-5.6 0-9.5 4.2-9.5 9.8V27l3.2-2.3 3.1 2.3 3.2-2.3 3.2 2.3 3.1-2.3 3.2 2.3V14.3c0-5.6-3.9-9.8-9.5-9.8z"/><circle class="eye" cx="12.6" cy="14" r="1.7"/><circle class="eye" cx="19.4" cy="14" r="1.7"/></svg>
+    <b>Ghosted</b>
+  </a>
+  <nav class="tabs" role="tablist" aria-label="Views">
+    <button role="tab" id="tab-pipeline" aria-selected="true" data-tab="pipeline">Pipeline</button>
+    <button role="tab" id="tab-leads" aria-selected="false" data-tab="leads">Leads <span class="pill dim" id="dead-count" hidden></span></button>
+    <button role="tab" id="tab-approve" aria-selected="false" data-tab="approve">Approve <span class="pill" id="queue-count" hidden></span></button>
+    <button role="tab" id="tab-outbox" aria-selected="false" data-tab="outbox">Outbox</button>
+  </nav>
+  <div class="actions">
+    <select id="runs" aria-label="Saved runs"><option value="">Saved runs</option></select>
+    <button id="again" class="ghost" hidden>Play it again</button>
+    <button id="new" class="primary">New run</button>
+  </div>
+</header>
+
+<main id="main"></main>
+
+<aside id="drawer" class="drawer" hidden aria-label="Details"></aside>
+
+<dialog id="ask" aria-labelledby="ask-title">
+  <form id="form" method="dialog">
+    <h2 id="ask-title">Which inbox should Ghosted read?</h2>
+    <label class="choice"><input type="radio" name="src" value="sample" checked>
+      <span><b>Use the sample</b><small>Brightwire Automation, a made-up agency: 24 leads, their email threads, call notes and a CRM sheet.
+        Some leads are traps: a bounce, an out-of-office, a soft "no", a CRM that's out of date.</small></span></label>
+    <label class="choice"><input type="radio" name="src" value="data">
+      <span><b>Use my own data</b><small>Put <code>inbox.json</code> and <code>crm.csv</code> (plus <code>call_notes.json</code> and
+        <code>offer.md</code> if you have them) in a folder named <code>data/</code> next to server.py. The format is in the README.</small></span></label>
+    <p class="fine">Takes about 3 minutes. Claude reads the dead threads and drafts replies on your Claude plan. Nothing is emailed:
+      approved replies are saved as .eml files for you to send.</p>
+    <p class="err" id="ask-err" role="alert"></p>
+    <div class="buttons"><button type="button" class="ghost" id="cancel">Cancel</button><button class="primary" id="go">Find my dead leads</button></div>
+  </form>
+</dialog>
+
+<script src="/app.js"></script>
+</body>
+</html>

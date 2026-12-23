@@ -1,0 +1,25 @@
+lead_id,name,company,email,stage,deal_value,last_contact,do_not_contact,owner_note
+L01,Maya Chen,Harborview Dental,maya@harborviewdental.example,Proposal sent,3500,2026-11-19,no,3 locations
+L02,Derek Okafor,Ironclad Fitness,derek@ironcladfitness.example,Proposal sent,3500,2026-11-25,no,
+L03,Priscilla Vance,Vance & Lowe Law,pvance@vancelowe.example,Proposal sent,3500,2026-11-20,no,
+L04,Tom Brennan,Brennan Heating & Air,tom@brennanhvac.example,Qualified,1500,2026-11-06,no,6 techs
+L05,Aisha Rahman,Bloom Pediatrics,aisha@bloompediatrics.example,Proposal sent,3500,2026-11-25,no,
+L06,Jordan Pike,Pike Realty Group,jordan@pikerealty.example,Qualified,3500,2026-11-13,no,12 agents
+L07,Sofia Marquez,Casa Verde Landscaping,sofia@casaverdelandscape.example,Proposal sent,1500,2026-11-11,no,
+L08,Ben Whitaker,Whitaker Auto Repair,ben@whitakerauto.example,Qualified,1500,2026-10-15,no,
+L09,Grace Liu,Lotus Day Spa,grace@lotusspa.example,New,0,2026-09-22,yes,Unsubscribed 2026-09-30
+L10,Marcus Webb,Webb Roofing,marcus@webbroofing.example,Qualified,1500,2026-11-30,no,
+L11,Hannah Schultz,Schultz Family Chiropractic,hannah@schultzchiro.example,Proposal sent,1500,2026-12-10,no,
+L12,Ryan Doyle,Doyle Plumbing,ryan@doyleplumbing.example,Qualified,1500,2026-12-16,no,Demo booked
+L13,Nina Petrova,Petrova Pilates,nina@petrovapilates.example,Qualified,1500,2026-12-11,no,
+L14,Carlos Mendes,Mendes Movers,carlos@mendesmovers.example,Won,1500,2026-10-09,no,Live since October
+L15,Olivia Grant,Grant Insurance Agency,olivia@grantinsurance.example,Won,3500,2026-11-05,no,
+L16,Kevin Park,Park Physical Therapy,kevin@parkpt.example,Proposal sent,3500,2026-11-02,no,
+L17,Rachel Adler,Adler Veterinary,rachel@adlervet.example,Lost,1500,2026-10-22,no,Lost: budget cut
+L18,Vikram Nair,Nair Accounting,vikram@nairaccounting.example,Proposal sent,1500,2026-11-17,no,
+L19,Elena Rossi,Rossi Bakery,elena@rossibakery.example,Qualified,1500,2026-11-20,no,2 locations
+L20,Jamal Carter,Carter Cleaning Co,jamal@cartercleaning.example,Negotiation,1500,2026-11-25,no,
+L21,Lily Tran,Tran Nail Studio,lily@trannails.example,New,0,2026-10-20,no,Cold outreach
+L22,Omar Haddad,Haddad Dental Lab,omar@haddaddentallab.example,Proposal sent,3500,2026-11-24,no,
+L23,Freya Lindqvist,Nordic Flow Yoga,freya@nordicflow.example,Qualified,1500,2026-12-10,no,
+L24,Patrick Moore,Moore Property Management,patrick@mooreproperty.example,Proposal sent,3500,2026-11-16,no,
